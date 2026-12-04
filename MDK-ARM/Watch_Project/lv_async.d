@@ -1,0 +1,12 @@
+watch_project\lv_async.o: ..\Middlewares\LVGL\src\misc\lv_async.c
+watch_project\lv_async.o: ..\Middlewares\LVGL\src\misc\lv_async.h
+watch_project\lv_async.o: ..\Middlewares\LVGL\src\misc\lv_types.h
+watch_project\lv_async.o: D:\Keil\ARM\ARMCC\Bin\..\include\stdint.h
+watch_project\lv_async.o: ..\Middlewares\LVGL\src\misc\lv_mem.h
+watch_project\lv_async.o: ..\Middlewares\LVGL\src\misc\../lv_conf_internal.h
+watch_project\lv_async.o: ..\Middlewares\LVGL\src\misc\../lv_conf_kconfig.h
+watch_project\lv_async.o: ../Middlewares/LVGL/lv_conf.h
+watch_project\lv_async.o: D:\Keil\ARM\ARMCC\Bin\..\include\stddef.h
+watch_project\lv_async.o: D:\Keil\ARM\ARMCC\Bin\..\include\string.h
+watch_project\lv_async.o: ..\Middlewares\LVGL\src\misc\lv_timer.h
+watch_project\lv_async.o: D:\Keil\ARM\ARMCC\Bin\..\include\stdbool.h

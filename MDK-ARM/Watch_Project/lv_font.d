@@ -1,0 +1,16 @@
+watch_project\lv_font.o: ..\Middlewares\LVGL\src\font\lv_font.c
+watch_project\lv_font.o: ..\Middlewares\LVGL\src\font\lv_font.h
+watch_project\lv_font.o: ..\Middlewares\LVGL\src\font\../lv_conf_internal.h
+watch_project\lv_font.o: D:\Keil\ARM\ARMCC\Bin\..\include\stdint.h
+watch_project\lv_font.o: ..\Middlewares\LVGL\src\font\../lv_conf_kconfig.h
+watch_project\lv_font.o: ../Middlewares/LVGL/lv_conf.h
+watch_project\lv_font.o: D:\Keil\ARM\ARMCC\Bin\..\include\stddef.h
+watch_project\lv_font.o: D:\Keil\ARM\ARMCC\Bin\..\include\stdbool.h
+watch_project\lv_font.o: ..\Middlewares\LVGL\src\font\lv_symbol_def.h
+watch_project\lv_font.o: ..\Middlewares\LVGL\src\font\../misc/lv_area.h
+watch_project\lv_font.o: ..\Middlewares\LVGL\src\font\../misc/lv_utils.h
+watch_project\lv_font.o: ..\Middlewares\LVGL\src\font\../misc/lv_log.h
+watch_project\lv_font.o: ..\Middlewares\LVGL\src\font\../misc/lv_types.h
+watch_project\lv_font.o: ..\Middlewares\LVGL\src\font\../misc/lv_assert.h
+watch_project\lv_font.o: ..\Middlewares\LVGL\src\font\../misc/lv_mem.h
+watch_project\lv_font.o: D:\Keil\ARM\ARMCC\Bin\..\include\string.h

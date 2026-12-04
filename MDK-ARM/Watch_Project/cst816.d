@@ -1,7 +1,7 @@
 watch_project\cst816.o: ..\BSP\TOUCH\CST816.c
 watch_project\cst816.o: ..\BSP\TOUCH\CST816.h
 watch_project\cst816.o: D:\Keil\ARM\ARMCC\Bin\..\include\stdint.h
-watch_project\cst816.o: ..\BSP\IIC\iic_hal.h
+watch_project\cst816.o: ../BSP/IIC/iic_hal.h
 watch_project\cst816.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
 watch_project\cst816.o: ../Core/Inc/stm32f4xx_hal_conf.h
 watch_project\cst816.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h

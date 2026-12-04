@@ -1,0 +1,13 @@
+watch_project\lv_color.o: ..\Middlewares\LVGL\src\misc\lv_color.c
+watch_project\lv_color.o: ..\Middlewares\LVGL\src\misc\lv_color.h
+watch_project\lv_color.o: ..\Middlewares\LVGL\src\misc\../lv_conf_internal.h
+watch_project\lv_color.o: D:\Keil\ARM\ARMCC\Bin\..\include\stdint.h
+watch_project\lv_color.o: ..\Middlewares\LVGL\src\misc\../lv_conf_kconfig.h
+watch_project\lv_color.o: ../Middlewares/LVGL/lv_conf.h
+watch_project\lv_color.o: ..\Middlewares\LVGL\src\misc\lv_assert.h
+watch_project\lv_color.o: ..\Middlewares\LVGL\src\misc\lv_log.h
+watch_project\lv_color.o: ..\Middlewares\LVGL\src\misc\lv_types.h
+watch_project\lv_color.o: ..\Middlewares\LVGL\src\misc\lv_mem.h
+watch_project\lv_color.o: D:\Keil\ARM\ARMCC\Bin\..\include\stddef.h
+watch_project\lv_color.o: D:\Keil\ARM\ARMCC\Bin\..\include\string.h
+watch_project\lv_color.o: ..\Middlewares\LVGL\src\misc\lv_math.h

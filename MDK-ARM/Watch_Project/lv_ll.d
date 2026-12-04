@@ -1,0 +1,11 @@
+watch_project\lv_ll.o: ..\Middlewares\LVGL\src\misc\lv_ll.c
+watch_project\lv_ll.o: ..\Middlewares\LVGL\src\misc\lv_ll.h
+watch_project\lv_ll.o: D:\Keil\ARM\ARMCC\Bin\..\include\stdint.h
+watch_project\lv_ll.o: D:\Keil\ARM\ARMCC\Bin\..\include\stddef.h
+watch_project\lv_ll.o: D:\Keil\ARM\ARMCC\Bin\..\include\stdbool.h
+watch_project\lv_ll.o: ..\Middlewares\LVGL\src\misc\lv_mem.h
+watch_project\lv_ll.o: ..\Middlewares\LVGL\src\misc\../lv_conf_internal.h
+watch_project\lv_ll.o: ..\Middlewares\LVGL\src\misc\../lv_conf_kconfig.h
+watch_project\lv_ll.o: ../Middlewares/LVGL/lv_conf.h
+watch_project\lv_ll.o: D:\Keil\ARM\ARMCC\Bin\..\include\string.h
+watch_project\lv_ll.o: ..\Middlewares\LVGL\src\misc\lv_types.h

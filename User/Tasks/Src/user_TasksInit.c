@@ -1,11 +1,13 @@
 #include "user_TasksInit.h"
 #include "user_HardwareInitTask.h"
 #include "user_InputTask.h"
+#include "user_LVGLTask.h"
 
 #include <stdio.h>
 
 static osThreadId_t hardwareInitHandle;
 static osThreadId_t inputHandle;
+static osThreadId_t lvglHandle;
 
 static const osThreadAttr_t hardwareInitAttr = {
     .name = "HardwareInit",
@@ -18,6 +20,13 @@ static const osThreadAttr_t inputTaskAttr = {
     .stack_size = 2048,
     .priority = (osPriority_t)osPriorityNormal,
 };
+
+static const osThreadAttr_t lvglTaskAttr = {
+    .name = "LvHandler",
+    .stack_size = 4096,
+    .priority = (osPriority_t)osPriorityLow,
+};
+
 
 void User_Tasks_Init(void)
 {
@@ -39,5 +48,15 @@ void User_Tasks_Init(void)
         if(inputHandle == NULL)
         {
             printf("Create InputTask failed\r\n");
-        }   
+        }
+
+    lvglHandle = osThreadNew(
+        LvHandlerTask,
+        NULL,
+        &lvglTaskAttr);
+
+    if (lvglHandle == NULL)
+        {
+            printf("Create LvHandlerTask failed\r\n");
+        }
 }

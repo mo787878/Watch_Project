@@ -2,9 +2,11 @@
 
 #include "cmsis_os.h"
 #include "delay.h"
-#include "lcd.h"
-#include "lcd_init.h"
 #include "CST816.h"
+#include "lvgl.h"
+#include "lv_port_disp.h"
+#include "lv_port_indev.h"
+#include "ui_test.h"
 
 #include <stdio.h>
 
@@ -17,15 +19,17 @@ void HardwareInitTask(void *argument)
 
     printf("Hardware init start\r\n");
 
-    LCD_Init();
-    printf("LCD init done\r\n");
+    lv_init();
 
-    CST816_GPIO_Init();
-    CST816_RESET();
+    lv_port_disp_init();
+    printf("LVGL display init done\r\n");
+
+    lv_port_indev_init();
     CST816_Config_AutoSleepTime(5);
+    printf("LVGL touch init done\r\n");
 
-    printf("CST816 init done\r\n");
-    printf("CST816 chip reg = 0x%02X\r\n", CST816_Get_ChipID());
-
+    ui_test_init();
+    printf("LVGL test UI created\r\n");
+    
     vTaskDelete(NULL);
 }

@@ -1,0 +1,17 @@
+watch_project\lv_bidi.o: ..\Middlewares\LVGL\src\misc\lv_bidi.c
+watch_project\lv_bidi.o: D:\Keil\ARM\ARMCC\Bin\..\include\stddef.h
+watch_project\lv_bidi.o: ..\Middlewares\LVGL\src\misc\lv_bidi.h
+watch_project\lv_bidi.o: ..\Middlewares\LVGL\src\misc\../lv_conf_internal.h
+watch_project\lv_bidi.o: D:\Keil\ARM\ARMCC\Bin\..\include\stdint.h
+watch_project\lv_bidi.o: ..\Middlewares\LVGL\src\misc\../lv_conf_kconfig.h
+watch_project\lv_bidi.o: ../Middlewares/LVGL/lv_conf.h
+watch_project\lv_bidi.o: D:\Keil\ARM\ARMCC\Bin\..\include\stdbool.h
+watch_project\lv_bidi.o: ..\Middlewares\LVGL\src\misc\lv_txt.h
+watch_project\lv_bidi.o: D:\Keil\ARM\ARMCC\Bin\..\include\stdarg.h
+watch_project\lv_bidi.o: ..\Middlewares\LVGL\src\misc\lv_area.h
+watch_project\lv_bidi.o: ..\Middlewares\LVGL\src\misc\../font/lv_font.h
+watch_project\lv_bidi.o: ..\Middlewares\LVGL\src\misc\../font/lv_symbol_def.h
+watch_project\lv_bidi.o: ..\Middlewares\LVGL\src\misc\lv_printf.h
+watch_project\lv_bidi.o: ..\Middlewares\LVGL\src\misc\lv_types.h
+watch_project\lv_bidi.o: ..\Middlewares\LVGL\src\misc\../misc/lv_mem.h
+watch_project\lv_bidi.o: D:\Keil\ARM\ARMCC\Bin\..\include\string.h

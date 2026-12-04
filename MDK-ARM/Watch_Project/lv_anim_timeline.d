@@ -1,0 +1,14 @@
+watch_project\lv_anim_timeline.o: ..\Middlewares\LVGL\src\misc\lv_anim_timeline.c
+watch_project\lv_anim_timeline.o: ..\Middlewares\LVGL\src\misc\lv_anim_timeline.h
+watch_project\lv_anim_timeline.o: ..\Middlewares\LVGL\src\misc\lv_anim.h
+watch_project\lv_anim_timeline.o: ..\Middlewares\LVGL\src\misc\../lv_conf_internal.h
+watch_project\lv_anim_timeline.o: D:\Keil\ARM\ARMCC\Bin\..\include\stdint.h
+watch_project\lv_anim_timeline.o: ..\Middlewares\LVGL\src\misc\../lv_conf_kconfig.h
+watch_project\lv_anim_timeline.o: ../Middlewares/LVGL/lv_conf.h
+watch_project\lv_anim_timeline.o: D:\Keil\ARM\ARMCC\Bin\..\include\stdbool.h
+watch_project\lv_anim_timeline.o: D:\Keil\ARM\ARMCC\Bin\..\include\stddef.h
+watch_project\lv_anim_timeline.o: ..\Middlewares\LVGL\src\misc\lv_mem.h
+watch_project\lv_anim_timeline.o: D:\Keil\ARM\ARMCC\Bin\..\include\string.h
+watch_project\lv_anim_timeline.o: ..\Middlewares\LVGL\src\misc\lv_types.h
+watch_project\lv_anim_timeline.o: ..\Middlewares\LVGL\src\misc\lv_assert.h
+watch_project\lv_anim_timeline.o: ..\Middlewares\LVGL\src\misc\lv_log.h

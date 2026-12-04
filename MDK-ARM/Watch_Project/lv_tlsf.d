@@ -1,0 +1,13 @@
+watch_project\lv_tlsf.o: ..\Middlewares\LVGL\src\misc\lv_tlsf.c
+watch_project\lv_tlsf.o: ..\Middlewares\LVGL\src\misc\../lv_conf_internal.h
+watch_project\lv_tlsf.o: D:\Keil\ARM\ARMCC\Bin\..\include\stdint.h
+watch_project\lv_tlsf.o: ..\Middlewares\LVGL\src\misc\../lv_conf_kconfig.h
+watch_project\lv_tlsf.o: ../Middlewares/LVGL/lv_conf.h
+watch_project\lv_tlsf.o: D:\Keil\ARM\ARMCC\Bin\..\include\limits.h
+watch_project\lv_tlsf.o: ..\Middlewares\LVGL\src\misc\lv_tlsf.h
+watch_project\lv_tlsf.o: D:\Keil\ARM\ARMCC\Bin\..\include\stddef.h
+watch_project\lv_tlsf.o: ..\Middlewares\LVGL\src\misc\lv_mem.h
+watch_project\lv_tlsf.o: D:\Keil\ARM\ARMCC\Bin\..\include\string.h
+watch_project\lv_tlsf.o: ..\Middlewares\LVGL\src\misc\lv_types.h
+watch_project\lv_tlsf.o: ..\Middlewares\LVGL\src\misc\lv_log.h
+watch_project\lv_tlsf.o: ..\Middlewares\LVGL\src\misc\lv_assert.h
