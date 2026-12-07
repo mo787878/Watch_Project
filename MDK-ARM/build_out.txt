@@ -1,0 +1,15 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\Keil\ARM\ARMCC\Bin'
+Build target 'Watch_Project'
+compiling ui_HomePage.c...
+..\User\GUI\Screens\HomePage\ui_HomePage.h(11): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\User\Func\PageManager.h(24): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\User\GUI\Screens\HomePage\ui_HomePage.c(64): warning:  #1-D: last line of file ends without a newline
+  }
+..\User\GUI\Screens\HomePage\ui_HomePage.c: 3 warnings, 0 errors
+linking...
+Program Size: Code=158736 RO-data=18656 RW-data=724 ZI-data=83564  
+FromELF: creating hex file...
+"Watch_Project\Watch_Project.axf" - 0 Error(s), 3 Warning(s).
+Build Time Elapsed:  00:00:07

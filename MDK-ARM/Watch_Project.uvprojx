@@ -339,7 +339,7 @@
               <MiscControls></MiscControls>
               <Define>USE_HAL_DRIVER,STM32F411xE</Define>
               <Undefine></Undefine>
-              <IncludePath>../Core/Inc;../Drivers/STM32F4xx_HAL_Driver/Inc;../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy;../Drivers/CMSIS/Device/ST/STM32F4xx/Include;../Drivers/CMSIS/Include;../Middlewares/Third_Party/FreeRTOS/Source/include;../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2;../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F;../User/Tasks/Inc;../System;../BSP/LCD;../BSP/KEY;../BSP/IIC;../BSP/TOUCH;../Middlewares/LVGL;../Middlewares/LVGL/porting;../Middlewares/LVGL/src;..\User\GUI</IncludePath>
+              <IncludePath>../Core/Inc;../Drivers/STM32F4xx_HAL_Driver/Inc;../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy;../Drivers/CMSIS/Device/ST/STM32F4xx/Include;../Drivers/CMSIS/Include;../Middlewares/Third_Party/FreeRTOS/Source/include;../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2;../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F;../User/Tasks/Inc;../System;../BSP/LCD;../BSP/KEY;../BSP/IIC;../BSP/TOUCH;../Middlewares/LVGL;../Middlewares/LVGL/porting;../Middlewares/LVGL/src;..\User\GUI;..\User\Func</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -781,6 +781,61 @@
               <FileName>ui_test.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\User\GUI\ui_test.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui_HomePage.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\User\GUI\Screens\HomePage\ui_HomePage.h</FilePath>
+            </File>
+            <File>
+              <FileName>ui_HomePage.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\GUI\Screens\HomePage\ui_HomePage.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui_MenuPage.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\User\GUI\Screens\MenuPage\ui_MenuPage.h</FilePath>
+            </File>
+            <File>
+              <FileName>ui_MenuPage.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\GUI\Screens\MenuPage\ui_MenuPage.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\User\GUI\ui.h</FilePath>
+            </File>
+            <File>
+              <FileName>ui.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\GUI\ui.c</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>Application/User/Func</GroupName>
+          <Files>
+            <File>
+              <FileName>AppEvent.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Func\AppEvent.c</FilePath>
+            </File>
+            <File>
+              <FileName>AppEvent.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\User\Func\AppEvent.h</FilePath>
+            </File>
+            <File>
+              <FileName>PageManager.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Func\PageManager.c</FilePath>
+            </File>
+            <File>
+              <FileName>PageManager.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\User\Func\PageManager.h</FilePath>
             </File>
           </Files>
         </Group>

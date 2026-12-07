@@ -170,5 +170,5 @@ watch_project\user_hardwareinittask.o: ../Middlewares/LVGL/src/extra/libs/rlotti
 watch_project\user_hardwareinittask.o: ../Middlewares/LVGL/src/extra/libs/ffmpeg/lv_ffmpeg.h
 watch_project\user_hardwareinittask.o: ../Middlewares/LVGL/porting/lv_port_disp.h
 watch_project\user_hardwareinittask.o: ../Middlewares/LVGL/porting/lv_port_indev.h
-watch_project\user_hardwareinittask.o: ..\User\GUI\ui_test.h
+watch_project\user_hardwareinittask.o: ..\User\GUI\ui.h
 watch_project\user_hardwareinittask.o: D:\Keil\ARM\ARMCC\Bin\..\include\stdio.h

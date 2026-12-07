@@ -6,7 +6,7 @@
 #include "lvgl.h"
 #include "lv_port_disp.h"
 #include "lv_port_indev.h"
-#include "ui_test.h"
+#include "ui.h"
 
 #include <stdio.h>
 
@@ -28,7 +28,7 @@ void HardwareInitTask(void *argument)
     CST816_Config_AutoSleepTime(5);
     printf("LVGL touch init done\r\n");
 
-    ui_test_init();
+    ui_init();
     printf("LVGL test UI created\r\n");
     
     vTaskDelete(NULL);
