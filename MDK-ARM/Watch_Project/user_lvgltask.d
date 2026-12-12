@@ -134,3 +134,5 @@ watch_project\user_lvgltask.o: ../Middlewares/LVGL/src/extra/libs/sjpg/lv_sjpg.h
 watch_project\user_lvgltask.o: ../Middlewares/LVGL/src/extra/libs/freetype/lv_freetype.h
 watch_project\user_lvgltask.o: ../Middlewares/LVGL/src/extra/libs/rlottie/lv_rlottie.h
 watch_project\user_lvgltask.o: ../Middlewares/LVGL/src/extra/libs/ffmpeg/lv_ffmpeg.h
+watch_project\user_lvgltask.o: ..\User\Func\AppEvent.h
+watch_project\user_lvgltask.o: ..\User\Func\PageManager.h

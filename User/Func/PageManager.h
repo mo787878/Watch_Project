@@ -12,6 +12,7 @@ typedef struct
 
 extern const page_t Page_Home;
 extern const page_t Page_Menu;
+extern const page_t Page_Settings;
 
 void Pages_Init(void);
 void Pages_Destroy(void);

@@ -16,4 +16,5 @@ watch_project\user_tasksinit.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS
 watch_project\user_tasksinit.o: ../User/Tasks/Inc/user_HardwareInitTask.h
 watch_project\user_tasksinit.o: ../User/Tasks/Inc/user_InputTask.h
 watch_project\user_tasksinit.o: ../User/Tasks/Inc/user_LVGLTask.h
+watch_project\user_tasksinit.o: ..\User\Func\AppEvent.h
 watch_project\user_tasksinit.o: D:\Keil\ARM\ARMCC\Bin\..\include\stdio.h

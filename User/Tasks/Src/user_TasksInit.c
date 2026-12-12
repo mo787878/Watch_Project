@@ -2,6 +2,8 @@
 #include "user_HardwareInitTask.h"
 #include "user_InputTask.h"
 #include "user_LVGLTask.h"
+#include "AppEvent.h"
+         
 
 #include <stdio.h>
 
@@ -30,6 +32,11 @@ static const osThreadAttr_t lvglTaskAttr = {
 
 void User_Tasks_Init(void)
 {
+    if (AppEvent_Init() != osOK)
+    {
+        printf("AppEvent_Init failed\r\n");
+    }
+    
     hardwareInitHandle = osThreadNew(
         HardwareInitTask,
         NULL,

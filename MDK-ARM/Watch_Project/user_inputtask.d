@@ -49,4 +49,5 @@ watch_project\user_inputtask.o: ../BSP/TOUCH/CST816.h
 watch_project\user_inputtask.o: ../BSP/IIC/iic_hal.h
 watch_project\user_inputtask.o: ../System/delay.h
 watch_project\user_inputtask.o: ../System/sys.h
+watch_project\user_inputtask.o: ..\User\Func\AppEvent.h
 watch_project\user_inputtask.o: D:\Keil\ARM\ARMCC\Bin\..\include\stdio.h

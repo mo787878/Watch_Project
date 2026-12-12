@@ -1,1 +1,15 @@
 watch_project\appevent.o: ..\User\Func\AppEvent.c
+watch_project\appevent.o: ..\User\Func\AppEvent.h
+watch_project\appevent.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os.h
+watch_project\appevent.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+watch_project\appevent.o: D:\Keil\ARM\ARMCC\Bin\..\include\stddef.h
+watch_project\appevent.o: D:\Keil\ARM\ARMCC\Bin\..\include\stdint.h
+watch_project\appevent.o: ../Core/Inc/FreeRTOSConfig.h
+watch_project\appevent.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+watch_project\appevent.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+watch_project\appevent.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+watch_project\appevent.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+watch_project\appevent.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+watch_project\appevent.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+watch_project\appevent.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+watch_project\appevent.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h

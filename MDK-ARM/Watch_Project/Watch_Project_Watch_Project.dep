@@ -451,7 +451,7 @@ I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6AF18498)
 I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6AF18498)
 I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6AF18498)
 F (..\User\Tasks\Inc\user_TasksInit.h)(0x6AFA9CED)()
-F (..\User\Tasks\Src\user_TasksInit.c)(0x6B122A35)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../User/Tasks/Inc -I ../System -I ../BSP/LCD -I ../BSP/KEY -I ../BSP/IIC -I ../BSP/TOUCH -I ../Middlewares/LVGL -I ../Middlewares/LVGL/porting -I ../Middlewares/LVGL/src -I ..\User\GUI -I ..\User\Func-I.\RTE\_Watch_Project-ID:\Keil\ARM\CMSIS\5.8.0\CMSIS\Core\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32F411xE -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F411xE-o watch_project\user_tasksinit.o --omf_browse watch_project\user_tasksinit.crf --depend watch_project\user_tasksinit.d)
+F (..\User\Tasks\Src\user_TasksInit.c)(0x6B1CE6E8)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../User/Tasks/Inc -I ../System -I ../BSP/LCD -I ../BSP/KEY -I ../BSP/IIC -I ../BSP/TOUCH -I ../Middlewares/LVGL -I ../Middlewares/LVGL/porting -I ../Middlewares/LVGL/src -I ..\User\GUI -I ..\User\Func-I.\RTE\_Watch_Project-ID:\Keil\ARM\CMSIS\5.8.0\CMSIS\Core\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32F411xE -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F411xE-o watch_project\user_tasksinit.o --omf_browse watch_project\user_tasksinit.crf --depend watch_project\user_tasksinit.d)
 I (../User/Tasks/Inc/user_TasksInit.h)(0x6AFA9CED)
 I (../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h)(0x6AF18457)
 I (D:\Keil\ARM\ARMCC\include\stddef.h)(0x6025237E)
@@ -469,6 +469,7 @@ I (../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h)(0x6AF18
 I (../User/Tasks/Inc/user_HardwareInitTask.h)(0x6B0015B4)
 I (../User/Tasks/Inc/user_InputTask.h)(0x6B03E3EF)
 I (../User/Tasks/Inc/user_LVGLTask.h)(0x6B12267F)
+I (..\User\Func\AppEvent.h)(0x6B1BAF4F)
 I (D:\Keil\ARM\ARMCC\include\stdio.h)(0x60252374)
 F (..\User\Tasks\Src\user_HardwareInitTask.c)(0x6B167629)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../User/Tasks/Inc -I ../System -I ../BSP/LCD -I ../BSP/KEY -I ../BSP/IIC -I ../BSP/TOUCH -I ../Middlewares/LVGL -I ../Middlewares/LVGL/porting -I ../Middlewares/LVGL/src -I ..\User\GUI -I ..\User\Func-I.\RTE\_Watch_Project-ID:\Keil\ARM\CMSIS\5.8.0\CMSIS\Core\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32F411xE -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F411xE-o watch_project\user_hardwareinittask.o --omf_browse watch_project\user_hardwareinittask.crf --depend watch_project\user_hardwareinittask.d)
 I (../User/Tasks/Inc/user_HardwareInitTask.h)(0x6B0015B4)
@@ -643,7 +644,7 @@ I (../Middlewares/LVGL/porting/lv_port_indev.h)(0x6AEB2706)
 I (..\User\GUI\ui.h)(0x6B167522)
 I (D:\Keil\ARM\ARMCC\include\stdio.h)(0x60252374)
 F (..\User\Tasks\Inc\user_HardwareInitTask.h)(0x6B0015B4)()
-F (..\User\Tasks\Src\user_InputTask.c)(0x6B122B87)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../User/Tasks/Inc -I ../System -I ../BSP/LCD -I ../BSP/KEY -I ../BSP/IIC -I ../BSP/TOUCH -I ../Middlewares/LVGL -I ../Middlewares/LVGL/porting -I ../Middlewares/LVGL/src -I ..\User\GUI -I ..\User\Func-I.\RTE\_Watch_Project-ID:\Keil\ARM\CMSIS\5.8.0\CMSIS\Core\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32F411xE -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F411xE-o watch_project\user_inputtask.o --omf_browse watch_project\user_inputtask.crf --depend watch_project\user_inputtask.d)
+F (..\User\Tasks\Src\user_InputTask.c)(0x6B1CE748)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../User/Tasks/Inc -I ../System -I ../BSP/LCD -I ../BSP/KEY -I ../BSP/IIC -I ../BSP/TOUCH -I ../Middlewares/LVGL -I ../Middlewares/LVGL/porting -I ../Middlewares/LVGL/src -I ..\User\GUI -I ..\User\Func-I.\RTE\_Watch_Project-ID:\Keil\ARM\CMSIS\5.8.0\CMSIS\Core\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32F411xE -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F411xE-o watch_project\user_inputtask.o --omf_browse watch_project\user_inputtask.crf --depend watch_project\user_inputtask.d)
 I (../User/Tasks/Inc/user_InputTask.h)(0x6B03E3EF)
 I (../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os.h)(0x6AF18457)
 I (../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h)(0x6AF18457)
@@ -693,9 +694,10 @@ I (../BSP/TOUCH/CST816.h)(0x6B06A616)
 I (../BSP/IIC/iic_hal.h)(0x6AEB2706)
 I (../System/delay.h)(0x6B00128C)
 I (../System/sys.h)(0x6AEB2706)
+I (..\User\Func\AppEvent.h)(0x6B1BAF4F)
 I (D:\Keil\ARM\ARMCC\include\stdio.h)(0x60252374)
 F (..\User\Tasks\Inc\user_InputTask.h)(0x6B03E3EF)()
-F (..\User\Tasks\Src\user_LVGLTask.c)(0x6B12C2B0)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../User/Tasks/Inc -I ../System -I ../BSP/LCD -I ../BSP/KEY -I ../BSP/IIC -I ../BSP/TOUCH -I ../Middlewares/LVGL -I ../Middlewares/LVGL/porting -I ../Middlewares/LVGL/src -I ..\User\GUI -I ..\User\Func-I.\RTE\_Watch_Project-ID:\Keil\ARM\CMSIS\5.8.0\CMSIS\Core\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32F411xE -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F411xE-o watch_project\user_lvgltask.o --omf_browse watch_project\user_lvgltask.crf --depend watch_project\user_lvgltask.d)
+F (..\User\Tasks\Src\user_LVGLTask.c)(0x6B1CE824)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../User/Tasks/Inc -I ../System -I ../BSP/LCD -I ../BSP/KEY -I ../BSP/IIC -I ../BSP/TOUCH -I ../Middlewares/LVGL -I ../Middlewares/LVGL/porting -I ../Middlewares/LVGL/src -I ..\User\GUI -I ..\User\Func-I.\RTE\_Watch_Project-ID:\Keil\ARM\CMSIS\5.8.0\CMSIS\Core\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32F411xE -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F411xE-o watch_project\user_lvgltask.o --omf_browse watch_project\user_lvgltask.crf --depend watch_project\user_lvgltask.d)
 I (../User/Tasks/Inc/user_LVGLTask.h)(0x6B12267F)
 I (../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os.h)(0x6AF18457)
 I (../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h)(0x6AF18457)
@@ -830,6 +832,8 @@ I (../Middlewares/LVGL/src/extra/libs/sjpg/lv_sjpg.h)(0x6AEB2706)
 I (../Middlewares/LVGL/src/extra/libs/freetype/lv_freetype.h)(0x6AEB2706)
 I (../Middlewares/LVGL/src/extra/libs/rlottie/lv_rlottie.h)(0x6AEB2706)
 I (../Middlewares/LVGL/src/extra/libs/ffmpeg/lv_ffmpeg.h)(0x6AEB2706)
+I (..\User\Func\AppEvent.h)(0x6B1BAF4F)
+I (..\User\Func\PageManager.h)(0x6B1D03E4)
 F (..\User\Tasks\Inc\user_LVGLTask.h)(0x6B12267F)()
 F (..\System\delay.c)(0x6B00128C)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../User/Tasks/Inc -I ../System -I ../BSP/LCD -I ../BSP/KEY -I ../BSP/IIC -I ../BSP/TOUCH -I ../Middlewares/LVGL -I ../Middlewares/LVGL/porting -I ../Middlewares/LVGL/src -I ..\User\GUI -I ..\User\Func-I.\RTE\_Watch_Project-ID:\Keil\ARM\CMSIS\5.8.0\CMSIS\Core\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32F411xE -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F411xE-o watch_project\delay.o --omf_browse watch_project\delay.crf --depend watch_project\delay.d)
 I (..\System\delay.h)(0x6B00128C)
@@ -1054,131 +1058,6 @@ I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6AF18498)
 I (../System/delay.h)(0x6B00128C)
 I (../System/sys.h)(0x6AEB2706)
 F (..\BSP\TOUCH\CST816.h)(0x6B06A616)()
-F (..\User\GUI\ui_test.h)(0x6B122CF2)()
-F (..\User\GUI\ui_test.c)(0x6B122D3F)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../User/Tasks/Inc -I ../System -I ../BSP/LCD -I ../BSP/KEY -I ../BSP/IIC -I ../BSP/TOUCH -I ../Middlewares/LVGL -I ../Middlewares/LVGL/porting -I ../Middlewares/LVGL/src -I ..\User\GUI -I ..\User\Func-I.\RTE\_Watch_Project-ID:\Keil\ARM\CMSIS\5.8.0\CMSIS\Core\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32F411xE -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F411xE-o watch_project\ui_test.o --omf_browse watch_project\ui_test.crf --depend watch_project\ui_test.d)
-I (..\User\GUI\ui_test.h)(0x6B122CF2)
-I (../Middlewares/LVGL/lvgl.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/misc/lv_log.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/misc/../lv_conf_internal.h)(0x6AEB2706)
-I (D:\Keil\ARM\ARMCC\include\stdint.h)(0x6025237E)
-I (../Middlewares/LVGL/src/misc/../lv_conf_kconfig.h)(0x6AEB2706)
-I (../Middlewares/LVGL/lv_conf.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/misc/lv_types.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/misc/lv_timer.h)(0x6AEB2706)
-I (D:\Keil\ARM\ARMCC\include\stdbool.h)(0x6025237C)
-I (../Middlewares/LVGL/src/misc/lv_math.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/misc/lv_mem.h)(0x6AEB2706)
-I (D:\Keil\ARM\ARMCC\include\stddef.h)(0x6025237E)
-I (D:\Keil\ARM\ARMCC\include\string.h)(0x6025237E)
-I (../Middlewares/LVGL/src/misc/lv_async.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/misc/lv_anim_timeline.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/misc/lv_anim.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/misc/lv_printf.h)(0x6AEB2706)
-I (D:\Keil\ARM\ARMCC\include\stdarg.h)(0x60252376)
-I (../Middlewares/LVGL/src/hal/lv_hal.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/lv_hal_disp.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../draw/lv_draw.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../draw/../misc/lv_style.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../draw/../misc/../font/lv_font.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../draw/../misc/../font/lv_symbol_def.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../draw/../misc/../font/../misc/lv_area.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../draw/../misc/lv_color.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../draw/../misc/lv_assert.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../draw/../misc/lv_txt.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../draw/../misc/lv_bidi.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../draw/../misc/lv_style_gen.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../draw/lv_img_decoder.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../draw/lv_img_buf.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../draw/../misc/lv_fs.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../draw/lv_img_cache.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../draw/lv_draw_rect.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../draw/sw/lv_draw_sw_gradient.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../draw/sw/lv_draw_sw_dither.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../draw/sw/../../core/lv_obj_pos.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../draw/lv_draw_label.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../draw/lv_draw_img.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../draw/lv_draw_line.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../draw/lv_draw_triangle.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../draw/lv_draw_arc.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../draw/lv_draw_mask.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/../misc/lv_ll.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/lv_hal_indev.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/hal/lv_hal_tick.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/core/lv_obj.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/core/lv_obj_tree.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/core/lv_obj_scroll.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/core/lv_obj_style.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/core/lv_obj_style_gen.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/core/lv_obj_draw.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/core/lv_obj_class.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/core/lv_event.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/core/lv_group.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/core/lv_indev.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/core/lv_refr.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/core/lv_disp.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/core/lv_theme.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/font/lv_font_loader.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/font/lv_font_fmt_txt.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/widgets/lv_arc.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/widgets/lv_btn.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/widgets/lv_img.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/widgets/lv_label.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/widgets/lv_line.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/widgets/lv_table.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/widgets/lv_checkbox.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/widgets/lv_bar.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/widgets/lv_slider.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/widgets/lv_btnmatrix.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/widgets/lv_dropdown.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/widgets/lv_roller.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/widgets/lv_textarea.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/widgets/lv_canvas.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/widgets/lv_switch.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/lv_api_map.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/../lvgl.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/lv_extra.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/widgets/lv_widgets.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/widgets/animimg/lv_animimg.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/widgets/animimg/../../../lvgl.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/widgets/calendar/lv_calendar.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/widgets/calendar/lv_calendar_header_arrow.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/widgets/calendar/lv_calendar_header_dropdown.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/widgets/chart/lv_chart.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/widgets/keyboard/lv_keyboard.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/widgets/list/lv_list.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/widgets/list/../../layouts/flex/lv_flex.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/widgets/menu/lv_menu.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/widgets/msgbox/lv_msgbox.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/widgets/meter/lv_meter.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/widgets/spinbox/lv_spinbox.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/widgets/spinner/lv_spinner.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/widgets/tabview/lv_tabview.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/widgets/tileview/lv_tileview.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/widgets/win/lv_win.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/widgets/colorwheel/lv_colorwheel.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/widgets/led/lv_led.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/widgets/imgbtn/lv_imgbtn.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/widgets/span/lv_span.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/layouts/lv_layouts.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/layouts/grid/lv_grid.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/themes/lv_themes.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/themes/default/lv_theme_default.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/themes/mono/lv_theme_mono.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/themes/basic/lv_theme_basic.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/others/lv_others.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/others/snapshot/lv_snapshot.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/others/monkey/lv_monkey.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/others/gridnav/lv_gridnav.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/libs/lv_libs.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/libs/bmp/lv_bmp.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/libs/fsdrv/lv_fsdrv.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/libs/png/lv_png.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/libs/gif/lv_gif.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/libs/qrcode/lv_qrcode.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/libs/sjpg/lv_sjpg.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/libs/freetype/lv_freetype.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/libs/rlottie/lv_rlottie.h)(0x6AEB2706)
-I (../Middlewares/LVGL/src/extra/libs/ffmpeg/lv_ffmpeg.h)(0x6AEB2706)
 F (..\User\GUI\Screens\HomePage\ui_HomePage.h)(0x6B166B4F)()
 F (..\User\GUI\Screens\HomePage\ui_HomePage.c)(0x6B16772F)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../User/Tasks/Inc -I ../System -I ../BSP/LCD -I ../BSP/KEY -I ../BSP/IIC -I ../BSP/TOUCH -I ../Middlewares/LVGL -I ../Middlewares/LVGL/porting -I ../Middlewares/LVGL/src -I ..\User\GUI -I ..\User\Func-I.\RTE\_Watch_Project-ID:\Keil\ARM\CMSIS\5.8.0\CMSIS\Core\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32F411xE -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F411xE-o watch_project\ui_homepage.o --omf_browse watch_project\ui_homepage.crf --depend watch_project\ui_homepage.d)
 I (..\User\GUI\Screens\HomePage\ui_HomePage.h)(0x6B166B4F)
@@ -1304,9 +1183,9 @@ I (../Middlewares/LVGL/src/extra/libs/sjpg/lv_sjpg.h)(0x6AEB2706)
 I (../Middlewares/LVGL/src/extra/libs/freetype/lv_freetype.h)(0x6AEB2706)
 I (../Middlewares/LVGL/src/extra/libs/rlottie/lv_rlottie.h)(0x6AEB2706)
 I (../Middlewares/LVGL/src/extra/libs/ffmpeg/lv_ffmpeg.h)(0x6AEB2706)
-I (..\User\Func\PageManager.h)(0x6B166B0C)
+I (..\User\Func\PageManager.h)(0x6B1D03E4)
 F (..\User\GUI\Screens\MenuPage\ui_MenuPage.h)(0x6B166F83)()
-F (..\User\GUI\Screens\MenuPage\ui_MenuPage.c)(0x6B16709E)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../User/Tasks/Inc -I ../System -I ../BSP/LCD -I ../BSP/KEY -I ../BSP/IIC -I ../BSP/TOUCH -I ../Middlewares/LVGL -I ../Middlewares/LVGL/porting -I ../Middlewares/LVGL/src -I ..\User\GUI -I ..\User\Func-I.\RTE\_Watch_Project-ID:\Keil\ARM\CMSIS\5.8.0\CMSIS\Core\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32F411xE -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F411xE-o watch_project\ui_menupage.o --omf_browse watch_project\ui_menupage.crf --depend watch_project\ui_menupage.d)
+F (..\User\GUI\Screens\MenuPage\ui_MenuPage.c)(0x6B1D0B1F)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../User/Tasks/Inc -I ../System -I ../BSP/LCD -I ../BSP/KEY -I ../BSP/IIC -I ../BSP/TOUCH -I ../Middlewares/LVGL -I ../Middlewares/LVGL/porting -I ../Middlewares/LVGL/src -I ..\User\GUI -I ..\User\Func-I.\RTE\_Watch_Project-ID:\Keil\ARM\CMSIS\5.8.0\CMSIS\Core\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32F411xE -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F411xE-o watch_project\ui_menupage.o --omf_browse watch_project\ui_menupage.crf --depend watch_project\ui_menupage.d)
 I (..\User\GUI\Screens\MenuPage\ui_MenuPage.h)(0x6B166F83)
 I (../Middlewares/LVGL/lvgl.h)(0x6AEB2706)
 I (../Middlewares/LVGL/src/misc/lv_log.h)(0x6AEB2706)
@@ -1430,11 +1309,10 @@ I (../Middlewares/LVGL/src/extra/libs/sjpg/lv_sjpg.h)(0x6AEB2706)
 I (../Middlewares/LVGL/src/extra/libs/freetype/lv_freetype.h)(0x6AEB2706)
 I (../Middlewares/LVGL/src/extra/libs/rlottie/lv_rlottie.h)(0x6AEB2706)
 I (../Middlewares/LVGL/src/extra/libs/ffmpeg/lv_ffmpeg.h)(0x6AEB2706)
-I (..\User\Func\PageManager.h)(0x6B166B0C)
-F (..\User\GUI\ui.h)(0x6B167522)()
-F (..\User\GUI\ui.c)(0x6B1675A5)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../User/Tasks/Inc -I ../System -I ../BSP/LCD -I ../BSP/KEY -I ../BSP/IIC -I ../BSP/TOUCH -I ../Middlewares/LVGL -I ../Middlewares/LVGL/porting -I ../Middlewares/LVGL/src -I ..\User\GUI -I ..\User\Func-I.\RTE\_Watch_Project-ID:\Keil\ARM\CMSIS\5.8.0\CMSIS\Core\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32F411xE -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F411xE-o watch_project\ui.o --omf_browse watch_project\ui.crf --depend watch_project\ui.d)
-I (..\User\GUI\ui.h)(0x6B167522)
-I (..\User\Func\PageManager.h)(0x6B166B0C)
+I (..\User\Func\PageManager.h)(0x6B1D03E4)
+F (..\User\GUI\Screens\SettingsPage\ui_SettingsPage.h)(0x6B1D050B)()
+F (..\User\GUI\Screens\SettingsPage\ui_SettingsPage.c)(0x6B1D0524)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../User/Tasks/Inc -I ../System -I ../BSP/LCD -I ../BSP/KEY -I ../BSP/IIC -I ../BSP/TOUCH -I ../Middlewares/LVGL -I ../Middlewares/LVGL/porting -I ../Middlewares/LVGL/src -I ..\User\GUI -I ..\User\Func-I.\RTE\_Watch_Project-ID:\Keil\ARM\CMSIS\5.8.0\CMSIS\Core\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32F411xE -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F411xE-o watch_project\ui_settingspage.o --omf_browse watch_project\ui_settingspage.crf --depend watch_project\ui_settingspage.d)
+I (..\User\GUI\Screens\SettingsPage\ui_SettingsPage.h)(0x6B1D050B)
 I (../Middlewares/LVGL/lvgl.h)(0x6AEB2706)
 I (../Middlewares/LVGL/src/misc/lv_log.h)(0x6AEB2706)
 I (../Middlewares/LVGL/src/misc/../lv_conf_internal.h)(0x6AEB2706)
@@ -1557,10 +1435,151 @@ I (../Middlewares/LVGL/src/extra/libs/sjpg/lv_sjpg.h)(0x6AEB2706)
 I (../Middlewares/LVGL/src/extra/libs/freetype/lv_freetype.h)(0x6AEB2706)
 I (../Middlewares/LVGL/src/extra/libs/rlottie/lv_rlottie.h)(0x6AEB2706)
 I (../Middlewares/LVGL/src/extra/libs/ffmpeg/lv_ffmpeg.h)(0x6AEB2706)
-F (..\User\Func\AppEvent.c)(0x6B12C0E2)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../User/Tasks/Inc -I ../System -I ../BSP/LCD -I ../BSP/KEY -I ../BSP/IIC -I ../BSP/TOUCH -I ../Middlewares/LVGL -I ../Middlewares/LVGL/porting -I ../Middlewares/LVGL/src -I ..\User\GUI -I ..\User\Func-I.\RTE\_Watch_Project-ID:\Keil\ARM\CMSIS\5.8.0\CMSIS\Core\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32F411xE -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F411xE-o watch_project\appevent.o --omf_browse watch_project\appevent.crf --depend watch_project\appevent.d)
-F (..\User\Func\AppEvent.h)(0x6B12C0E2)()
-F (..\User\Func\PageManager.c)(0x6B1674E0)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../User/Tasks/Inc -I ../System -I ../BSP/LCD -I ../BSP/KEY -I ../BSP/IIC -I ../BSP/TOUCH -I ../Middlewares/LVGL -I ../Middlewares/LVGL/porting -I ../Middlewares/LVGL/src -I ..\User\GUI -I ..\User\Func-I.\RTE\_Watch_Project-ID:\Keil\ARM\CMSIS\5.8.0\CMSIS\Core\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32F411xE -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F411xE-o watch_project\pagemanager.o --omf_browse watch_project\pagemanager.crf --depend watch_project\pagemanager.d)
-I (..\User\Func\PageManager.h)(0x6B166B0C)
+I (..\User\Func\PageManager.h)(0x6B1D03E4)
+F (..\User\GUI\ui.h)(0x6B167522)()
+F (..\User\GUI\ui.c)(0x6B1675A5)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../User/Tasks/Inc -I ../System -I ../BSP/LCD -I ../BSP/KEY -I ../BSP/IIC -I ../BSP/TOUCH -I ../Middlewares/LVGL -I ../Middlewares/LVGL/porting -I ../Middlewares/LVGL/src -I ..\User\GUI -I ..\User\Func-I.\RTE\_Watch_Project-ID:\Keil\ARM\CMSIS\5.8.0\CMSIS\Core\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32F411xE -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F411xE-o watch_project\ui.o --omf_browse watch_project\ui.crf --depend watch_project\ui.d)
+I (..\User\GUI\ui.h)(0x6B167522)
+I (..\User\Func\PageManager.h)(0x6B1D03E4)
+I (../Middlewares/LVGL/lvgl.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/misc/lv_log.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/misc/../lv_conf_internal.h)(0x6AEB2706)
+I (D:\Keil\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../Middlewares/LVGL/src/misc/../lv_conf_kconfig.h)(0x6AEB2706)
+I (../Middlewares/LVGL/lv_conf.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/misc/lv_types.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/misc/lv_timer.h)(0x6AEB2706)
+I (D:\Keil\ARM\ARMCC\include\stdbool.h)(0x6025237C)
+I (../Middlewares/LVGL/src/misc/lv_math.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/misc/lv_mem.h)(0x6AEB2706)
+I (D:\Keil\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (D:\Keil\ARM\ARMCC\include\string.h)(0x6025237E)
+I (../Middlewares/LVGL/src/misc/lv_async.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/misc/lv_anim_timeline.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/misc/lv_anim.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/misc/lv_printf.h)(0x6AEB2706)
+I (D:\Keil\ARM\ARMCC\include\stdarg.h)(0x60252376)
+I (../Middlewares/LVGL/src/hal/lv_hal.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/lv_hal_disp.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../draw/lv_draw.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../draw/../misc/lv_style.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../draw/../misc/../font/lv_font.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../draw/../misc/../font/lv_symbol_def.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../draw/../misc/../font/../misc/lv_area.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../draw/../misc/lv_color.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../draw/../misc/lv_assert.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../draw/../misc/lv_txt.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../draw/../misc/lv_bidi.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../draw/../misc/lv_style_gen.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../draw/lv_img_decoder.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../draw/lv_img_buf.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../draw/../misc/lv_fs.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../draw/lv_img_cache.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../draw/lv_draw_rect.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../draw/sw/lv_draw_sw_gradient.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../draw/sw/lv_draw_sw_dither.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../draw/sw/../../core/lv_obj_pos.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../draw/lv_draw_label.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../draw/lv_draw_img.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../draw/lv_draw_line.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../draw/lv_draw_triangle.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../draw/lv_draw_arc.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../draw/lv_draw_mask.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/../misc/lv_ll.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/lv_hal_indev.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/hal/lv_hal_tick.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/core/lv_obj.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/core/lv_obj_tree.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/core/lv_obj_scroll.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/core/lv_obj_style.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/core/lv_obj_style_gen.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/core/lv_obj_draw.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/core/lv_obj_class.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/core/lv_event.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/core/lv_group.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/core/lv_indev.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/core/lv_refr.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/core/lv_disp.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/core/lv_theme.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/font/lv_font_loader.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/font/lv_font_fmt_txt.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/widgets/lv_arc.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/widgets/lv_btn.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/widgets/lv_img.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/widgets/lv_label.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/widgets/lv_line.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/widgets/lv_table.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/widgets/lv_checkbox.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/widgets/lv_bar.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/widgets/lv_slider.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/widgets/lv_btnmatrix.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/widgets/lv_dropdown.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/widgets/lv_roller.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/widgets/lv_textarea.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/widgets/lv_canvas.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/widgets/lv_switch.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/lv_api_map.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/../lvgl.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/lv_extra.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/widgets/lv_widgets.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/widgets/animimg/lv_animimg.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/widgets/animimg/../../../lvgl.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/widgets/calendar/lv_calendar.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/widgets/calendar/lv_calendar_header_arrow.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/widgets/calendar/lv_calendar_header_dropdown.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/widgets/chart/lv_chart.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/widgets/keyboard/lv_keyboard.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/widgets/list/lv_list.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/widgets/list/../../layouts/flex/lv_flex.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/widgets/menu/lv_menu.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/widgets/msgbox/lv_msgbox.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/widgets/meter/lv_meter.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/widgets/spinbox/lv_spinbox.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/widgets/spinner/lv_spinner.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/widgets/tabview/lv_tabview.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/widgets/tileview/lv_tileview.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/widgets/win/lv_win.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/widgets/colorwheel/lv_colorwheel.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/widgets/led/lv_led.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/widgets/imgbtn/lv_imgbtn.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/widgets/span/lv_span.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/layouts/lv_layouts.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/layouts/grid/lv_grid.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/themes/lv_themes.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/themes/default/lv_theme_default.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/themes/mono/lv_theme_mono.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/themes/basic/lv_theme_basic.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/others/lv_others.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/others/snapshot/lv_snapshot.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/others/monkey/lv_monkey.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/others/gridnav/lv_gridnav.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/libs/lv_libs.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/libs/bmp/lv_bmp.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/libs/fsdrv/lv_fsdrv.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/libs/png/lv_png.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/libs/gif/lv_gif.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/libs/qrcode/lv_qrcode.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/libs/sjpg/lv_sjpg.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/libs/freetype/lv_freetype.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/libs/rlottie/lv_rlottie.h)(0x6AEB2706)
+I (../Middlewares/LVGL/src/extra/libs/ffmpeg/lv_ffmpeg.h)(0x6AEB2706)
+F (..\User\Func\AppEvent.c)(0x6B1BAF63)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../User/Tasks/Inc -I ../System -I ../BSP/LCD -I ../BSP/KEY -I ../BSP/IIC -I ../BSP/TOUCH -I ../Middlewares/LVGL -I ../Middlewares/LVGL/porting -I ../Middlewares/LVGL/src -I ..\User\GUI -I ..\User\Func-I.\RTE\_Watch_Project-ID:\Keil\ARM\CMSIS\5.8.0\CMSIS\Core\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32F411xE -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F411xE-o watch_project\appevent.o --omf_browse watch_project\appevent.crf --depend watch_project\appevent.d)
+I (..\User\Func\AppEvent.h)(0x6B1BAF4F)
+I (../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os.h)(0x6AF18457)
+I (../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h)(0x6AF18457)
+I (D:\Keil\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (D:\Keil\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../Core/Inc/FreeRTOSConfig.h)(0x6B07E8E2)
+I (../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h)(0x6AF18457)
+I (../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h)(0x6AF18457)
+I (../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h)(0x6AF18457)
+I (../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h)(0x6AF18457)
+I (../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h)(0x6AF18457)
+I (../Middlewares/Third_Party/FreeRTOS/Source/include/task.h)(0x6AF18457)
+I (../Middlewares/Third_Party/FreeRTOS/Source/include/list.h)(0x6AF18457)
+I (../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h)(0x6AF18457)
+F (..\User\Func\AppEvent.h)(0x6B1BAF4F)()
+F (..\User\Func\PageManager.c)(0x6B1D0601)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../User/Tasks/Inc -I ../System -I ../BSP/LCD -I ../BSP/KEY -I ../BSP/IIC -I ../BSP/TOUCH -I ../Middlewares/LVGL -I ../Middlewares/LVGL/porting -I ../Middlewares/LVGL/src -I ..\User\GUI -I ..\User\Func-I.\RTE\_Watch_Project-ID:\Keil\ARM\CMSIS\5.8.0\CMSIS\Core\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32F411xE -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F411xE-o watch_project\pagemanager.o --omf_browse watch_project\pagemanager.crf --depend watch_project\pagemanager.d)
+I (..\User\Func\PageManager.h)(0x6B1D03E4)
 I (../Middlewares/LVGL/lvgl.h)(0x6AEB2706)
 I (../Middlewares/LVGL/src/misc/lv_log.h)(0x6AEB2706)
 I (../Middlewares/LVGL/src/misc/../lv_conf_internal.h)(0x6AEB2706)
@@ -1685,7 +1704,8 @@ I (../Middlewares/LVGL/src/extra/libs/rlottie/lv_rlottie.h)(0x6AEB2706)
 I (../Middlewares/LVGL/src/extra/libs/ffmpeg/lv_ffmpeg.h)(0x6AEB2706)
 I (..\User\GUI\Screens/HomePage/ui_HomePage.h)(0x6B166B4F)
 I (..\User\GUI\Screens/MenuPage/ui_MenuPage.h)(0x6B166F83)
-F (..\User\Func\PageManager.h)(0x6B166B0C)()
+I (..\User\GUI\Screens/SettingsPage/ui_SettingsPage.h)(0x6B1D050B)
+F (..\User\Func\PageManager.h)(0x6B1D03E4)()
 F (../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c)(0x6AF18498)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../User/Tasks/Inc -I ../System -I ../BSP/LCD -I ../BSP/KEY -I ../BSP/IIC -I ../BSP/TOUCH -I ../Middlewares/LVGL -I ../Middlewares/LVGL/porting -I ../Middlewares/LVGL/src -I ..\User\GUI -I ..\User\Func-I.\RTE\_Watch_Project-ID:\Keil\ARM\CMSIS\5.8.0\CMSIS\Core\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32F411xE -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F411xE-o watch_project\stm32f4xx_hal_tim.o --omf_browse watch_project\stm32f4xx_hal_tim.crf --depend watch_project\stm32f4xx_hal_tim.d)
 I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6AF18498)
 I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B000958)

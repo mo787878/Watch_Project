@@ -22,12 +22,43 @@ Dialog DLL:      TCM.DLL V1.53.0.0
  
 <h2>Project:</h2>
 f:\Project\Watch_Project\MDK-ARM\Watch_Project.uvprojx
-Project File Date:  12/05/2026
+Project File Date:  12/12/2026
 
 <h2>Output:</h2>
 *** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\Keil\ARM\ARMCC\Bin'
 Build target 'Watch_Project'
-"Watch_Project\Watch_Project.axf" - 0 Error(s), 0 Warning(s).
+compiling ui_SettingsPage.c...
+..\User\GUI\Screens\SettingsPage\ui_SettingsPage.h(11): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\User\Func\PageManager.h(25): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\User\GUI\Screens\SettingsPage\ui_SettingsPage.c(75): warning:  #1-D: last line of file ends without a newline
+  }
+..\User\GUI\Screens\SettingsPage\ui_SettingsPage.c: 3 warnings, 0 errors
+compiling ui_MenuPage.c...
+..\User\GUI\Screens\MenuPage\ui_MenuPage.h(11): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\User\Func\PageManager.h(25): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\User\GUI\Screens\MenuPage\ui_MenuPage.c(99): warning:  #1-D: last line of file ends without a newline
+  }
+..\User\GUI\Screens\MenuPage\ui_MenuPage.c: 3 warnings, 0 errors
+compiling PageManager.c...
+..\User\Func\PageManager.h(25): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\User\GUI\Screens/HomePage/ui_HomePage.h(11): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\User\GUI\Screens/MenuPage/ui_MenuPage.h(11): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\User\GUI\Screens/SettingsPage/ui_SettingsPage.h(11): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\User\Func\PageManager.c(138): warning:  #1-D: last line of file ends without a newline
+  }
+..\User\Func\PageManager.c: 5 warnings, 0 errors
+linking...
+Program Size: Code=159868 RO-data=18680 RW-data=752 ZI-data=83584  
+FromELF: creating hex file...
+"Watch_Project\Watch_Project.axf" - 0 Error(s), 11 Warning(s).
 
 <h2>Software Packages used:</h2>
 
@@ -50,7 +81,7 @@ Package Vendor: Keil
 
    * Component: ARM::CMSIS:CORE:5.5.0
       Include file:  CMSIS\Core\Include\tz_context.h
-Build Time Elapsed:  00:00:04
+Build Time Elapsed:  00:00:03
 </pre>
 </body>
 </html>

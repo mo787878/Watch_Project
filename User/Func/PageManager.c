@@ -2,6 +2,9 @@
 
 #include "Screens/HomePage/ui_HomePage.h"
 #include "Screens/MenuPage/ui_MenuPage.h"
+#include "Screens/SettingsPage/ui_SettingsPage.h"
+
+#define PAGE_STACK_MAX_DEPTH 4U
 
 const page_t Page_Home = {
     .name = "Home",
@@ -15,16 +18,43 @@ const page_t Page_Menu = {
     .deinit = ui_MenuPage_deinit,
 };
 
-static const page_t *current_page = NULL;
+const page_t Page_Settings = {
+    .name = "Settings",
+    .init = ui_SettingsPage_init,
+    .deinit = ui_SettingsPage_deinit,
+};
+
+static const page_t *page_stack[PAGE_STACK_MAX_DEPTH];
+static uint8_t page_stack_top = 0;
+
+static const page_t *Page_Get_Current_Internal(void)
+{
+    if (page_stack_top == 0)
+    {
+        return NULL;
+    }
+
+    return page_stack[page_stack_top - 1];
+}
 
 void Page_Load(const page_t *page)
 {
+    const page_t *current_page;
+    uint8_t next_top;
+
     if (page == NULL)
     {
         return;
     }
 
+    current_page = Page_Get_Current_Internal();
+
     if (current_page == page)
+    {
+        return;
+    }
+
+    if (page_stack_top >= PAGE_STACK_MAX_DEPTH)
     {
         return;
     }
@@ -35,7 +65,41 @@ void Page_Load(const page_t *page)
         current_page->deinit();
     }
 
-    current_page = page;
+    next_top = page_stack_top;
+    page_stack[next_top] = page;
+    page_stack_top = next_top + 1;
+
+    if (page->init != NULL)
+    {
+        page->init();
+    }
+}
+
+void Page_Back(void)
+{
+    const page_t *current_page;
+
+    if (page_stack_top == 0)
+    {
+        Page_Load(&Page_Home);
+        return;
+    }
+
+    if (page_stack_top == 1)
+    {
+        return;
+    }
+
+    current_page = page_stack[page_stack_top - 1];
+
+    if (current_page->deinit != NULL)
+    {
+        current_page->deinit();
+    }
+
+    page_stack_top--;
+
+    current_page = page_stack[page_stack_top - 1];
 
     if (current_page->init != NULL)
     {
@@ -43,40 +107,32 @@ void Page_Load(const page_t *page)
     }
 }
 
-    void Page_Back(void)
+void Pages_Init(void)
+{
+    page_stack_top = 0;
+    Page_Load(&Page_Home);
+}
+
+void Pages_Destroy(void)
+{
+    const page_t *current_page;
+
+    if (page_stack_top == 0)
     {
-        if (current_page == NULL)
-        {
-            Page_Load(&Page_Home);
-            return;
-        }
-
-        if (current_page == &Page_Home)
-        {
-            return;
-        }
-
-        Page_Load(&Page_Home);
+        return;
     }
 
-    void Pages_Init(void)
+    current_page = page_stack[page_stack_top - 1];
+
+    if (current_page->deinit != NULL)
     {
-        current_page = NULL;
-        Page_Load(&Page_Home);
+        current_page->deinit();
     }
 
-    void Pages_Destroy(void)
-    {
-        if (current_page != NULL &&
-            current_page->deinit != NULL)
-        {
-            current_page->deinit();
-        }
+    page_stack_top = 0;
+}
 
-        current_page = NULL;
-    }
-
-    const page_t *Page_Get_Current(void)
-    {
-        return current_page;
-    }
+const page_t *Page_Get_Current(void)
+{
+    return Page_Get_Current_Internal();
+}
