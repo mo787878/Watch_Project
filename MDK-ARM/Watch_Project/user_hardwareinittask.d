@@ -41,6 +41,8 @@ watch_project\user_hardwareinittask.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32
 watch_project\user_hardwareinittask.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h
 watch_project\user_hardwareinittask.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
 watch_project\user_hardwareinittask.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
+watch_project\user_hardwareinittask.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rtc.h
+watch_project\user_hardwareinittask.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rtc_ex.h
 watch_project\user_hardwareinittask.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h
 watch_project\user_hardwareinittask.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
 watch_project\user_hardwareinittask.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
@@ -170,5 +172,6 @@ watch_project\user_hardwareinittask.o: ../Middlewares/LVGL/src/extra/libs/rlotti
 watch_project\user_hardwareinittask.o: ../Middlewares/LVGL/src/extra/libs/ffmpeg/lv_ffmpeg.h
 watch_project\user_hardwareinittask.o: ../Middlewares/LVGL/porting/lv_port_disp.h
 watch_project\user_hardwareinittask.o: ../Middlewares/LVGL/porting/lv_port_indev.h
-watch_project\user_hardwareinittask.o: ..\User\GUI\ui.h
+watch_project\user_hardwareinittask.o: ../User/GUI/ui.h
+watch_project\user_hardwareinittask.o: ../User/Func/TimeService.h
 watch_project\user_hardwareinittask.o: D:\Keil\ARM\ARMCC\Bin\..\include\stdio.h

@@ -7,6 +7,7 @@
 #include "lv_port_disp.h"
 #include "lv_port_indev.h"
 #include "ui.h"
+#include "TimeService.h"
 
 #include <stdio.h>
 
@@ -17,6 +18,26 @@ void HardwareInitTask(void *argument)
     (void)argument;
     delay_init();
 
+    TimeService_Init();
+
+    watch_time_t time;
+
+    if (TimeService_Read(&time))
+    {
+        printf(
+            "RTC: %04u-%02u-%02u %02u:%02u:%02u\r\n",
+            (unsigned int)time.year,
+            (unsigned int)time.month,
+            (unsigned int)time.day,
+            (unsigned int)time.hours,
+            (unsigned int)time.minutes,
+            (unsigned int)time.seconds);
+    }
+    else
+    {
+        printf("RTC read failed\r\n");
+    }
+    
     printf("Hardware init start\r\n");
 
     lv_init();

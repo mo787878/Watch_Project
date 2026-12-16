@@ -123,6 +123,6 @@ watch_project\pagemanager.o: ../Middlewares/LVGL/src/extra/libs/sjpg/lv_sjpg.h
 watch_project\pagemanager.o: ../Middlewares/LVGL/src/extra/libs/freetype/lv_freetype.h
 watch_project\pagemanager.o: ../Middlewares/LVGL/src/extra/libs/rlottie/lv_rlottie.h
 watch_project\pagemanager.o: ../Middlewares/LVGL/src/extra/libs/ffmpeg/lv_ffmpeg.h
-watch_project\pagemanager.o: ..\User\GUI\Screens/HomePage/ui_HomePage.h
-watch_project\pagemanager.o: ..\User\GUI\Screens/MenuPage/ui_MenuPage.h
-watch_project\pagemanager.o: ..\User\GUI\Screens/SettingsPage/ui_SettingsPage.h
+watch_project\pagemanager.o: ../User/GUI/Screens/HomePage/ui_HomePage.h
+watch_project\pagemanager.o: ../User/GUI/Screens/MenuPage/ui_MenuPage.h
+watch_project\pagemanager.o: ../User/GUI/Screens/SettingsPage/ui_SettingsPage.h

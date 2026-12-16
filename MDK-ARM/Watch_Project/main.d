@@ -28,6 +28,8 @@ watch_project\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex
 watch_project\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h
 watch_project\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
 watch_project\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
+watch_project\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rtc.h
+watch_project\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rtc_ex.h
 watch_project\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h
 watch_project\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
 watch_project\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
@@ -44,6 +46,7 @@ watch_project\main.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
 watch_project\main.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
 watch_project\main.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h
 watch_project\main.o: ../Core/Inc/dma.h
+watch_project\main.o: ../Core/Inc/rtc.h
 watch_project\main.o: ../Core/Inc/spi.h
 watch_project\main.o: ../Core/Inc/usart.h
 watch_project\main.o: ../Core/Inc/gpio.h

@@ -41,6 +41,8 @@ watch_project\user_inputtask.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ha
 watch_project\user_inputtask.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h
 watch_project\user_inputtask.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
 watch_project\user_inputtask.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
+watch_project\user_inputtask.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rtc.h
+watch_project\user_inputtask.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rtc_ex.h
 watch_project\user_inputtask.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h
 watch_project\user_inputtask.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
 watch_project\user_inputtask.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
@@ -49,5 +51,5 @@ watch_project\user_inputtask.o: ../BSP/TOUCH/CST816.h
 watch_project\user_inputtask.o: ../BSP/IIC/iic_hal.h
 watch_project\user_inputtask.o: ../System/delay.h
 watch_project\user_inputtask.o: ../System/sys.h
-watch_project\user_inputtask.o: ..\User\Func\AppEvent.h
+watch_project\user_inputtask.o: ../User/Func/AppEvent.h
 watch_project\user_inputtask.o: D:\Keil\ARM\ARMCC\Bin\..\include\stdio.h

@@ -1,6 +1,6 @@
 watch_project\ui.o: ..\User\GUI\ui.c
 watch_project\ui.o: ..\User\GUI\ui.h
-watch_project\ui.o: ..\User\Func\PageManager.h
+watch_project\ui.o: ../User/Func/PageManager.h
 watch_project\ui.o: ../Middlewares/LVGL/lvgl.h
 watch_project\ui.o: ../Middlewares/LVGL/src/misc/lv_log.h
 watch_project\ui.o: ../Middlewares/LVGL/src/misc/../lv_conf_internal.h

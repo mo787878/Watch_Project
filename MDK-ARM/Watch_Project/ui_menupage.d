@@ -123,4 +123,4 @@ watch_project\ui_menupage.o: ../Middlewares/LVGL/src/extra/libs/sjpg/lv_sjpg.h
 watch_project\ui_menupage.o: ../Middlewares/LVGL/src/extra/libs/freetype/lv_freetype.h
 watch_project\ui_menupage.o: ../Middlewares/LVGL/src/extra/libs/rlottie/lv_rlottie.h
 watch_project\ui_menupage.o: ../Middlewares/LVGL/src/extra/libs/ffmpeg/lv_ffmpeg.h
-watch_project\ui_menupage.o: ..\User\Func\PageManager.h
+watch_project\ui_menupage.o: ../User/Func/PageManager.h
