@@ -3,6 +3,8 @@
 #include "Screens/HomePage/ui_HomePage.h"
 #include "Screens/MenuPage/ui_MenuPage.h"
 #include "Screens/SettingsPage/ui_SettingsPage.h"
+#include "Screens/TimeSetPage/ui_TimeSetPage.h"
+#include "Screens/DateSetPage/ui_DateSetPage.h"
 
 #define PAGE_STACK_MAX_DEPTH 4U
 
@@ -22,6 +24,18 @@ const page_t Page_Settings = {
     .name = "Settings",
     .init = ui_SettingsPage_init,
     .deinit = ui_SettingsPage_deinit,
+};
+
+const page_t Page_TimeSet = {
+    .name = "TimeSet",
+    .init = ui_TimeSetPage_init,
+    .deinit = ui_TimeSetPage_deinit,
+};
+
+const page_t Page_DateSet = {
+    .name = "DateSet",
+    .init = ui_DateSetPage_init,
+    .deinit = ui_DateSetPage_deinit,
 };
 
 static const page_t *page_stack[PAGE_STACK_MAX_DEPTH];

@@ -1,11 +1,24 @@
 #include "ui_SettingsPage.h"
+
 #include "PageManager.h"
 
 lv_obj_t *ui_SettingsPage = NULL;
 
-static lv_obj_t *ui_SettingsPageTitle = NULL;
-static lv_obj_t *ui_SettingsPageBackButton = NULL;
-static lv_obj_t *ui_SettingsPageBackLabel = NULL;
+static void time_button_event_cb(lv_event_t *event)
+{
+    if (lv_event_get_code(event) == LV_EVENT_CLICKED)
+    {
+        Page_Load(&Page_TimeSet);
+    }
+}
+
+static void date_button_event_cb(lv_event_t *event)
+{
+    if (lv_event_get_code(event) == LV_EVENT_CLICKED)
+    {
+        Page_Load(&Page_DateSet);
+    }
+}
 
 static void back_button_event_cb(lv_event_t *event)
 {
@@ -15,48 +28,74 @@ static void back_button_event_cb(lv_event_t *event)
     }
 }
 
+static lv_obj_t *create_button(
+    lv_obj_t *parent,
+    const char *text,
+    lv_coord_t y,
+    lv_event_cb_t callback)
+{
+    lv_obj_t *button = lv_btn_create(parent);
+    lv_obj_t *label = lv_label_create(button);
+
+    lv_obj_set_size(button, 150, 42);
+    lv_obj_align(
+        button,
+        LV_ALIGN_CENTER,
+        0,
+        y);
+
+    lv_label_set_text(label, text);
+    lv_obj_center(label);
+
+    lv_obj_add_event_cb(
+        button,
+        callback,
+        LV_EVENT_CLICKED,
+        NULL);
+
+    return button;
+}
+
 void ui_SettingsPage_init(void)
 {
+    lv_obj_t *title;
+
     ui_SettingsPage = lv_obj_create(NULL);
 
     lv_obj_set_style_bg_color(
         ui_SettingsPage,
         lv_color_black(),
         0);
+    lv_obj_set_style_text_color(
+        ui_SettingsPage,
+        lv_color_white(),
+        0);
 
-    ui_SettingsPageTitle = lv_label_create(
-        ui_SettingsPage);
-    lv_label_set_text(ui_SettingsPageTitle, "SETTINGS");
+    title = lv_label_create(ui_SettingsPage);
+    lv_label_set_text(title, "SETTINGS");
     lv_obj_align(
-        ui_SettingsPageTitle,
+        title,
         LV_ALIGN_TOP_MID,
         0,
-        50);
+        35);
 
-    ui_SettingsPageBackButton = lv_btn_create(
-        ui_SettingsPage);
-    lv_obj_set_size(
-        ui_SettingsPageBackButton,
-        140,
-        60);
-    lv_obj_align(
-        ui_SettingsPageBackButton,
-        LV_ALIGN_CENTER,
-        0,
-        20);
+    create_button(
+        ui_SettingsPage,
+        "SET TIME",
+        -45,
+        time_button_event_cb);
 
-    ui_SettingsPageBackLabel = lv_label_create(
-        ui_SettingsPageBackButton);
-    lv_label_set_text(
-        ui_SettingsPageBackLabel,
-        "BACK");
-    lv_obj_center(ui_SettingsPageBackLabel);
+    create_button(
+        ui_SettingsPage,
+        "SET DATE",
+        10,
+        date_button_event_cb);
 
-    lv_obj_add_event_cb(
-        ui_SettingsPageBackButton,
-        back_button_event_cb,
-        LV_EVENT_CLICKED,
-        NULL);
+    create_button(
+        ui_SettingsPage,
+        "BACK",
+        65,
+        back_button_event_cb);
 
     lv_disp_load_scr(ui_SettingsPage);
 }
@@ -69,7 +108,4 @@ void ui_SettingsPage_deinit(void)
     }
 
     ui_SettingsPage = NULL;
-    ui_SettingsPageTitle = NULL;
-    ui_SettingsPageBackButton = NULL;
-    ui_SettingsPageBackLabel = NULL;
 }

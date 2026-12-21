@@ -829,6 +829,16 @@
           <GroupName>Application/User/GUI</GroupName>
           <Files>
             <File>
+              <FileName>ui.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\User\GUI\ui.h</FilePath>
+            </File>
+            <File>
+              <FileName>ui.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\GUI\ui.c</FilePath>
+            </File>
+            <File>
               <FileName>ui_HomePage.h</FileName>
               <FileType>5</FileType>
               <FilePath>..\User\GUI\Screens\HomePage\ui_HomePage.h</FilePath>
@@ -859,14 +869,24 @@
               <FilePath>..\User\GUI\Screens\SettingsPage\ui_SettingsPage.c</FilePath>
             </File>
             <File>
-              <FileName>ui.h</FileName>
+              <FileName>ui_TimeSetPage.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\User\GUI\ui.h</FilePath>
+              <FilePath>..\User\GUI\Screens\TimeSetPage\ui_TimeSetPage.h</FilePath>
             </File>
             <File>
-              <FileName>ui.c</FileName>
+              <FileName>ui_TimeSetPage.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\User\GUI\ui.c</FilePath>
+              <FilePath>..\User\GUI\Screens\TimeSetPage\ui_TimeSetPage.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui_DateSetPage.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\User\GUI\Screens\DateSetPage\ui_DateSetPage.h</FilePath>
+            </File>
+            <File>
+              <FileName>ui_DateSetPage.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\GUI\Screens\DateSetPage\ui_DateSetPage.c</FilePath>
             </File>
           </Files>
         </Group>
