@@ -147,17 +147,20 @@ static void disp_init(void)
 /*Flush the content of the internal buffer the specific area on the display
  *You can use DMA or any hardware acceleration to do this operation in the background but
  *'lv_disp_flush_ready()' has to be called when finished.*/
-static void disp_flush(lv_disp_drv_t * disp_drv, const lv_area_t * area, lv_color_t * color_p)
+static void disp_flush(
+    lv_disp_drv_t *disp_drv,
+    const lv_area_t *area,
+    lv_color_t *color_p)
 {
-    /*The most simple case (but also the slowest) to put all pixels to the screen one-by-one*/
+    LCD_Color_Render(
+        area->x1,
+        area->y1,
+        area->x2,
+        area->y2,
+        (u16 *)color_p);
 
-    LCD_Color_Render(area->x1,area->y1,area->x2,area->y2,(u16*)color_p);
-
-    /*IMPORTANT!!!
-     *Inform the graphics library that you are ready with the flushing*/
     lv_disp_flush_ready(disp_drv);
 }
-
 /*OPTIONAL: GPU INTERFACE*/
 
 /*If your MCU has hardware accelerator (GPU) then you can use it to fill a memory with a color*/

@@ -15,6 +15,11 @@ extern const page_t Page_Menu;
 extern const page_t Page_Settings;
 extern const page_t Page_TimeSet;
 extern const page_t Page_DateSet;
+extern const page_t Page_About;
+extern const page_t Page_Calendar;
+extern const page_t Page_Timer;
+extern const page_t Page_Calculator;
+extern const page_t Page_Game2048;
 
 void Pages_Init(void);
 void Pages_Destroy(void);

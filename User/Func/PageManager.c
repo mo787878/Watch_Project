@@ -5,6 +5,11 @@
 #include "Screens/SettingsPage/ui_SettingsPage.h"
 #include "Screens/TimeSetPage/ui_TimeSetPage.h"
 #include "Screens/DateSetPage/ui_DateSetPage.h"
+#include "Screens/AboutPage/ui_AboutPage.h"
+#include "Screens/CalendarPage/ui_CalendarPage.h"
+#include "Screens/TimerPage/ui_TimerPage.h"
+#include "Screens/CalculatorPage/ui_CalculatorPage.h"
+#include "Screens/Game2048Page/ui_Game2048Page.h"
 
 #define PAGE_STACK_MAX_DEPTH 4U
 
@@ -36,6 +41,38 @@ const page_t Page_DateSet = {
     .name = "DateSet",
     .init = ui_DateSetPage_init,
     .deinit = ui_DateSetPage_deinit,
+};
+
+const page_t Page_About = {
+    .name = "About",
+    .init = ui_AboutPage_init,
+    .deinit = ui_AboutPage_deinit,
+};
+
+const page_t Page_Calendar = {
+    .name = "Calendar",
+    .init = ui_CalendarPage_init,
+    .deinit = ui_CalendarPage_deinit,
+};
+
+const page_t Page_Timer = {
+    .name = "Timer",
+    .init = ui_TimerPage_init,
+    .deinit = ui_TimerPage_deinit,
+};
+
+#include "Screens/CalculatorPage/ui_CalculatorPage.h"
+
+const page_t Page_Calculator = {
+    .name = "Calculator",
+    .init = ui_CalculatorPage_init,
+    .deinit = ui_CalculatorPage_deinit,
+};
+
+const page_t Page_Game2048 = {
+    .name = "Game2048",
+    .init = ui_Game2048Page_init,
+    .deinit = ui_Game2048Page_deinit,
 };
 
 static const page_t *page_stack[PAGE_STACK_MAX_DEPTH];

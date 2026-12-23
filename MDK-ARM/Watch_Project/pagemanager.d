@@ -128,3 +128,8 @@ watch_project\pagemanager.o: ../User/GUI/Screens/MenuPage/ui_MenuPage.h
 watch_project\pagemanager.o: ../User/GUI/Screens/SettingsPage/ui_SettingsPage.h
 watch_project\pagemanager.o: ../User/GUI/Screens/TimeSetPage/ui_TimeSetPage.h
 watch_project\pagemanager.o: ../User/GUI/Screens/DateSetPage/ui_DateSetPage.h
+watch_project\pagemanager.o: ../User/GUI/Screens/AboutPage/ui_AboutPage.h
+watch_project\pagemanager.o: ../User/GUI/Screens/CalendarPage/ui_CalendarPage.h
+watch_project\pagemanager.o: ../User/GUI/Screens/TimerPage/ui_TimerPage.h
+watch_project\pagemanager.o: ../User/GUI/Screens/CalculatorPage/ui_CalculatorPage.h
+watch_project\pagemanager.o: ../User/GUI/Screens/Game2048Page/ui_Game2048Page.h

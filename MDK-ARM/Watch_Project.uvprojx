@@ -888,6 +888,56 @@
               <FileType>1</FileType>
               <FilePath>..\User\GUI\Screens\DateSetPage\ui_DateSetPage.c</FilePath>
             </File>
+            <File>
+              <FileName>ui_AboutPage.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\User\GUI\Screens\AboutPage\ui_AboutPage.h</FilePath>
+            </File>
+            <File>
+              <FileName>ui_AboutPage.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\GUI\Screens\AboutPage\ui_AboutPage.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui_CalendarPage.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\User\GUI\Screens\CalendarPage\ui_CalendarPage.h</FilePath>
+            </File>
+            <File>
+              <FileName>ui_CalendarPage.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\GUI\Screens\CalendarPage\ui_CalendarPage.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui_TimerPage.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\User\GUI\Screens\TimerPage\ui_TimerPage.h</FilePath>
+            </File>
+            <File>
+              <FileName>ui_TimerPage.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\GUI\Screens\TimerPage\ui_TimerPage.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui_CalculatorPage.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\User\GUI\Screens\CalculatorPage\ui_CalculatorPage.h</FilePath>
+            </File>
+            <File>
+              <FileName>ui_CalculatorPage.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\GUI\Screens\CalculatorPage\ui_CalculatorPage.c</FilePath>
+            </File>
+            <File>
+              <FileName>ui_Game2048Page.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\User\GUI\Screens\Game2048Page\ui_Game2048Page.h</FilePath>
+            </File>
+            <File>
+              <FileName>ui_Game2048Page.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\GUI\Screens\Game2048Page\ui_Game2048Page.c</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>
@@ -922,6 +972,26 @@
               <FileName>TimeService.h</FileName>
               <FileType>5</FileType>
               <FilePath>..\User\Func\TimeService.h</FilePath>
+            </File>
+            <File>
+              <FileName>Calculator.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\User\Func\Calculator.h</FilePath>
+            </File>
+            <File>
+              <FileName>Calculator.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Func\Calculator.c</FilePath>
+            </File>
+            <File>
+              <FileName>Game2048.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\User\Func\Game2048.h</FilePath>
+            </File>
+            <File>
+              <FileName>Game2048.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\User\Func\Game2048.c</FilePath>
             </File>
           </Files>
         </Group>

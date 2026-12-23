@@ -28,6 +28,14 @@ static void back_button_event_cb(lv_event_t *event)
     }
 }
 
+static void about_button_event_cb(lv_event_t *event)
+{
+    if (lv_event_get_code(event) == LV_EVENT_CLICKED)
+    {
+        Page_Load(&Page_About);
+    }
+}
+
 static lv_obj_t *create_button(
     lv_obj_t *parent,
     const char *text,
@@ -77,24 +85,30 @@ void ui_SettingsPage_init(void)
         title,
         LV_ALIGN_TOP_MID,
         0,
-        35);
+        25);
 
     create_button(
         ui_SettingsPage,
         "SET TIME",
-        -45,
+        -75,
         time_button_event_cb);
 
     create_button(
         ui_SettingsPage,
         "SET DATE",
-        10,
+        -25,
         date_button_event_cb);
 
     create_button(
         ui_SettingsPage,
+        "ABOUT",
+        25,
+        about_button_event_cb);
+
+    create_button(
+        ui_SettingsPage,
         "BACK",
-        65,
+        75,
         back_button_event_cb);
 
     lv_disp_load_scr(ui_SettingsPage);

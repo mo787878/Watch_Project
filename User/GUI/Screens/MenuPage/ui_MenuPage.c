@@ -3,13 +3,37 @@
 
 lv_obj_t *ui_MenuPage = NULL;
 
-static lv_obj_t *ui_MenuPageTitle = NULL;
+static void calendar_button_event_cb(lv_event_t *event)
+{
+    if (lv_event_get_code(event) == LV_EVENT_CLICKED)
+    {
+        Page_Load(&Page_Calendar);
+    }
+}
 
-static lv_obj_t *ui_MenuPageSettingsButton = NULL;
-static lv_obj_t *ui_MenuPageSettingsLabel = NULL;
+static void timer_button_event_cb(lv_event_t *event)
+{
+    if (lv_event_get_code(event) == LV_EVENT_CLICKED)
+    {
+        Page_Load(&Page_Timer);
+    }
+}
 
-static lv_obj_t *ui_MenuPageBackButton = NULL;
-static lv_obj_t *ui_MenuPageBackLabel = NULL;
+static void calculator_button_event_cb(lv_event_t *event)
+{
+    if (lv_event_get_code(event) == LV_EVENT_CLICKED)
+    {
+        Page_Load(&Page_Calculator);
+    }
+}
+
+static void game2048_button_event_cb(lv_event_t *event)
+{
+    if (lv_event_get_code(event) == LV_EVENT_CLICKED)
+    {
+        Page_Load(&Page_Game2048);
+    }
+}
 
 static void settings_button_event_cb(lv_event_t *event)
 {
@@ -27,56 +51,116 @@ static void back_button_event_cb(lv_event_t *event)
     }
 }
 
+static lv_obj_t *create_menu_button(
+    lv_obj_t *parent,
+    const char *text,
+    lv_coord_t x,
+    lv_coord_t y,
+    lv_coord_t width,
+    lv_coord_t height,
+    lv_event_cb_t callback)
+{
+    lv_obj_t *button = lv_btn_create(parent);
+    lv_obj_t *label = lv_label_create(button);
+
+    lv_obj_set_size(button, width, height);
+    lv_obj_align(
+        button,
+        LV_ALIGN_CENTER,
+        x,
+        y);
+
+    lv_label_set_text(label, text);
+    lv_obj_center(label);
+
+    lv_obj_add_event_cb(
+        button,
+        callback,
+        LV_EVENT_CLICKED,
+        NULL);
+
+    return button;
+}
+
 void ui_MenuPage_init(void)
 {
+    lv_obj_t *title;
+
     ui_MenuPage = lv_obj_create(NULL);
 
     lv_obj_set_style_bg_color(
         ui_MenuPage,
         lv_color_black(),
         0);
+    lv_obj_set_style_text_color(
+        ui_MenuPage,
+        lv_color_white(),
+        0);
+    lv_obj_clear_flag(
+        ui_MenuPage,
+        LV_OBJ_FLAG_SCROLLABLE);
 
-    ui_MenuPageTitle = lv_label_create(ui_MenuPage);
-    lv_label_set_text(ui_MenuPageTitle, "MENU");
-    lv_obj_align(ui_MenuPageTitle, LV_ALIGN_TOP_MID, 0, 50);
-
-    ui_MenuPageSettingsButton = lv_btn_create(ui_MenuPage);
-    lv_obj_set_size(ui_MenuPageSettingsButton, 150, 50);
+    title = lv_label_create(ui_MenuPage);
+    lv_label_set_text(title, "MENU");
     lv_obj_align(
-        ui_MenuPageSettingsButton,
-        LV_ALIGN_CENTER,
+        title,
+        LV_ALIGN_TOP_MID,
         0,
-        -20);
+        20);
 
-    ui_MenuPageSettingsLabel = lv_label_create(
-        ui_MenuPageSettingsButton);
-    lv_label_set_text(ui_MenuPageSettingsLabel, "SETTINGS");
-    lv_obj_center(ui_MenuPageSettingsLabel);
+    create_menu_button(
+        ui_MenuPage,
+        "CALENDAR",
+        -57,
+        -55,
+        106,
+        48,
+        calendar_button_event_cb);
 
-    lv_obj_add_event_cb(
-        ui_MenuPageSettingsButton,
-        settings_button_event_cb,
-        LV_EVENT_CLICKED,
-        NULL);
+    create_menu_button(
+        ui_MenuPage,
+        "TIMER",
+        57,
+        -55,
+        106,
+        48,
+        timer_button_event_cb);
 
-    ui_MenuPageBackButton = lv_btn_create(ui_MenuPage);
-    lv_obj_set_size(ui_MenuPageBackButton, 150, 50);
-    lv_obj_align(
-        ui_MenuPageBackButton,
-        LV_ALIGN_CENTER,
-        0,
-        60);
+    create_menu_button(
+        ui_MenuPage,
+        "CALCULATOR",
+        -57,
+        5,
+        106,
+        48,
+        calculator_button_event_cb);
 
-    ui_MenuPageBackLabel = lv_label_create(
-        ui_MenuPageBackButton);
-    lv_label_set_text(ui_MenuPageBackLabel, "BACK");
-    lv_obj_center(ui_MenuPageBackLabel);
+    create_menu_button(
+        ui_MenuPage,
+        "2048",
+        57,
+        5,
+        106,
+        48,
+        game2048_button_event_cb);
 
-    lv_obj_add_event_cb(
-        ui_MenuPageBackButton,
-        back_button_event_cb,
-        LV_EVENT_CLICKED,
-        NULL);
+    create_menu_button(
+        ui_MenuPage,
+        "SETTINGS",
+        -57,
+        65,
+        106,
+        44,
+        settings_button_event_cb);
+
+    create_menu_button(
+        ui_MenuPage,
+        "BACK",
+        57,
+        65,
+        106,
+        44,
+        back_button_event_cb);
 
     lv_disp_load_scr(ui_MenuPage);
 }
@@ -89,11 +173,4 @@ void ui_MenuPage_deinit(void)
     }
 
     ui_MenuPage = NULL;
-    ui_MenuPageTitle = NULL;
-
-    ui_MenuPageSettingsButton = NULL;
-    ui_MenuPageSettingsLabel = NULL;
-
-    ui_MenuPageBackButton = NULL;
-    ui_MenuPageBackLabel = NULL;
 }
